@@ -23,7 +23,14 @@ Abra http://localhost:5517 (no celular, na mesma rede: http://IP-DO-PC:5517).
 "A Matrícula": as seções são registros de cartório (R.1, AV.2…), e o número da matrícula é a OAB dele (200.110).
 Preto e marfim do logo, com um único acento em vermelho-lacre. Títulos em Newsreader, texto em IBM Plex Sans, rótulos em IBM Plex Mono.
 
-## Publicação
+## Publicação (como está no ar)
 
-Para publicar, aponte a hospedagem (por exemplo, Netlify) para a pasta `site/`.
+1. **GitHub Pages:** todo push na `main` que altere `site/` publica sozinho em
+   https://alexriberti-ai.github.io/PriolliADV/ (veja `.github/workflows/pages.yml`).
+2. **Wix (priolli.adv.br):** o domínio continua no plano Wix. Em Configurações → Código personalizado há dois trechos em "Body - início", em todas as páginas:
+   - **Site Priolli (landing page):** um iframe em tela cheia com o endereço do GitHub Pages, que esconde a página do Wix.
+   - **Site Priolli (ajuste celular):** troca a largura fixa de 320px que o Wix usa no celular por `width=device-width`.
+3. O título e a descrição que aparecem no Google e no WhatsApp ficam no Wix: Marketing → SEO → Páginas principais → HOME.
+
+Para atualizar o site, basta enviar a alteração para o GitHub. O Wix não precisa ser mexido.
 O DNS do domínio fica no Registro.br. Não altere os registros MX e TXT: o e-mail é do Google Workspace.
