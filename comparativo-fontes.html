@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparativo de fontes · Priolli</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400;0,500;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@1&family=Gloock&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#efeae0;color:#141412;font-family:"IBM Plex Mono",monospace}
+.f{padding:40px 56px 48px;border-bottom:1px solid rgba(20,20,18,.2)}
+.tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9b2a20;margin-bottom:18px}
+.a{font-size:46px;line-height:1.12;letter-spacing:-.015em;margin:0 0 22px}
+.b{font-size:96px;line-height:.95;letter-spacing:-.025em;margin:0 0 22px}
+.c{font-size:34px;display:flex;gap:64px}
+em{color:#9b2a20}.b em{color:inherit}
+</style></head><body>
+<script>
+const F=[
+ ["A · Atual: Bodoni Moda","'Bodoni Moda'",400],
+ ["B · Libre Bodoni","'Libre Bodoni'",400],
+ ["C · Newsreader","'Newsreader'",400],
+ ["D · Libre Caslon Display","'Libre Caslon Display'",400],
+ ["E · Gloock","'Gloock'",400]];
+document.write(F.map(([n,f,w])=>`<section class="f" style="font-family:${f},serif;font-weight:${w}"><div class="tag" style="font-family:'IBM Plex Mono'">${n}</div>
+<p class="a">Um imóvel costuma ser o maior patrimônio<br>de uma família ou de uma empresa.<br>Por isso o trabalho começa <em>antes</em> do problema.</p>
+<p class="b">Três cômodos,<br>uma <em>saída.</em></p>
+<div class="c"><span>Prevenir</span><span>Negociar</span><span>Litigar</span></div></section>`).join(""));
+</script>
+</body></html>
